@@ -23,7 +23,7 @@ Search a catalogue of 40,159 fashion products with a photo or a sentence. CLIP t
 
 ## Home Credit: risk-adjusted customer value
 
-A capstone project with [Saadet Barılday Mayuk](https://github.com/sbmayuk) that groups bank customers by risk and potential, then matches each group to a lending strategy. I worked on the machine learning notebook.
+A capstone project with that groups bank customers by risk and potential, then matches each group to a lending strategy. I worked on the machine learning notebook.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" alt="Default rate by segment: priority growth 4.13%, relationship development 5.17%, controlled growth 10.55%, risk mitigation 14.80%." width="100%"></picture>
 

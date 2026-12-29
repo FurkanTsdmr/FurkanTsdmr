@@ -6,11 +6,11 @@ I'm a software developer and technical educator in Istanbul, moving into data sc
 
 **I'm open to roles in data science, data analytics and machine learning.**
 
-<a href="https://clinquant-cendol-d016fa.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" alt="Portfolio" height="40"></picture></a>
-<a href="https://www.linkedin.com/in/furkan-tasdemir/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
-<a href="https://www.kaggle.com/furkantasdemirr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-kaggle-dark.svg"><img src="assets/link-kaggle-light.svg" alt="Kaggle" height="40"></picture></a>
-<a href="https://www.youtube.com/@KodMimar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-youtube-dark.svg"><img src="assets/link-youtube-light.svg" alt="YouTube" height="40"></picture></a>
-<a href="https://medium.com/@furkantsdmr97"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-medium-dark.svg"><img src="assets/link-medium-light.svg" alt="Medium" height="40"></picture></a>
+<a href="https://clinquant-cendol-d016fa.netlify.app/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" alt="Portfolio" height="40"></picture></a>
+<a href="https://www.linkedin.com/in/furkan-tasdemir/" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
+<a href="https://www.kaggle.com/furkantasdemirr" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-kaggle-dark.svg"><img src="assets/link-kaggle-light.svg" alt="Kaggle" height="40"></picture></a>
+<a href="https://www.youtube.com/@KodMimar" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-youtube-dark.svg"><img src="assets/link-youtube-light.svg" alt="YouTube" height="40"></picture></a>
+<a href="https://medium.com/@furkantsdmr97" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-medium-dark.svg"><img src="assets/link-medium-light.svg" alt="Medium" height="40"></picture></a>
 
 ## Visual Search & Auto-Catalog
 
